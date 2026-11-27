@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -5186,11 +5186,11 @@
 <p>这样可以确保 <code>TIMESTAMP</code> 列的行为是明确的，并且在不同版本的 MySQL 或其他数据库之间迁移时减少潜在的问题。</p>
 <h2 id="countcount1count">count(*)、count(1)、count(字段) 的区别<a class="headerlink" href="#countcount1count" title="Permanent link">&para;</a></h2>
 <ul>
-<li>**count(<em>)</em>*：统计结果集中的行数，包括 <code>NULL</code> 值。</li>
+<li><strong>count(*)</strong>：统计结果集中的行数，包括 <code>NULL</code> 值。</li>
 <li><strong>count(1)</strong>：与 <code>count(*)</code> 功能类似，也是统计结果集中的行数，性能上基本没有差异。</li>
 <li><strong>count (字段)</strong>：统计指定字段非 <code>NULL</code> 值的行数。如果该字段存在 <code>NULL</code> 值，<code>count(字段)</code> 的结果会小于 <code>count(*)</code>。</li>
 </ul>
-<p>**执行效率：count(<em>) = count(1) &gt; count(字段)</em>*。因为 count(字段) 的查询使用全表扫描（有索引时用索引），一般还会判断字段是否为 NULL，造成额外开销。</p>
+<p><strong>执行效率：count(*) = count(1) &gt; count(字段)</strong>。因为 count(字段) 的查询使用全表扫描（有索引时用索引），一般还会判断字段是否为 NULL，造成额外开销。</p>
 <p>count(1) 会被 MySQL 优化成 count(*)。</p>
 <h2 id="int11-11">int(11) 中的 11 表示什么？<a class="headerlink" href="#int11-11" title="Permanent link">&para;</a></h2>
 <p><strong>表示的是显示宽度，不影响存储的大小或数据范围。</strong>该设置主要是为了在查询结果中<strong>保持一致的显示格式</strong>。</p>
