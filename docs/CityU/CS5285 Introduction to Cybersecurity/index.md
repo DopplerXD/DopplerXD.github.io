@@ -10,6 +10,9 @@
 - [Lecture 4：公开密钥加密](Lecture%204%20Public%20Key%20Encryption.md)
 - [Lecture 5：数字签名、哈希与消息认证码](Lecture%205%20Signatures%20Hashes%20and%20MACs.md)
 - [Lecture 6：实体认证](Lecture%206%20Authentication.md)
+- [Lecture 7：密钥管理](Lecture%207%20Key%20Management.md)
+- [Lecture 8：计算机安全](Lecture%208%20Computer%20Security.md)
+- [Lecture 9：网络安全](Lecture%209%20Network%20Security.md)
 - [Exercise 1](Exercise%201.md)
 
 ## 课程安排
